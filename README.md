@@ -9,11 +9,11 @@ Análisis de un experimento A/B para decidir qué versión de una landing page (
 | Métrica | Página A | Página B | Diferencia |
 |---|---|---|---|
 | Usuarios | 19,982 | 20,018 | — |
+| Usuarios convertidos | 2,512 | 3,194 | — |
 | Tasa de conversión | 12.57% | 15.96% | +3.4 puntos (≈27% relativo) |
 | Gasto promedio por usuario convertido | 61.09 | 68.75 | +12.5% |
-| Gasto promedio por usuario expuesto | 7.68 | 10.97 | +42.8% |
 
-Las diferencias entre A y B son estadísticamente significativas (p < 0.001).
+Las diferencias en conversión y gasto entre A y B son estadísticamente significativas (p < 0.001).
 
 ## ❓ Preguntas de negocio
 
@@ -84,7 +84,7 @@ proyecto-ab-test-landing/
 ## ▶️ Cómo ejecutarlo
 
 ```bash
-git clone https://github.com/TU_USUARIO/proyecto-ab-test-landing.git
+git clone https://github.com/velascojeff040-lab/proyecto-ab-test-landing.git
 cd proyecto-ab-test-landing
 pip install -r requirements.txt
 jupyter notebook notebooks/ab_test_landing_page.ipynb
@@ -96,4 +96,4 @@ Python, pandas, SciPy, statsmodels, seaborn, Matplotlib y Jupyter.
 
 ## 👤 Autor
 
-**TU NOMBRE** — [LinkedIn](TU_ENLACE_DE_LINKEDIN)
+**Jefferson Velasco** — [GitHub](https://github.com/velascojeff040-lab)
