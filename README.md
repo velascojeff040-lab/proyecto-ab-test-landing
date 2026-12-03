@@ -96,4 +96,4 @@ Python, pandas, SciPy, statsmodels, seaborn, Matplotlib y Jupyter.
 
 ## 👤 Autor
 
-**Jefferson Velasco** — [GitHub](https://github.com/velascojeff040-lab)
+**Jefferson Velasco** — [LinkedIn](https://www.linkedin.com/in/jefferson00velasco/) · [GitHub](https://github.com/velascojeff040-lab)
